@@ -1,0 +1,7 @@
+DeFi Primitive Library
+* AMM math (constant product, concentrated liquidity basics)
+* Order book matching engine
+* Generic over token types
+* Comprehensive error handling
+* Property-based tests
+* Publish to crates.io as a learning exercise
